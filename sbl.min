@@ -29246,6 +29246,7 @@ error  beq  r_cim,=cmlab,cmple jump if error in scanning label
        mov  kvert,wa         save error code
        zer  scnrs            reset rescan switch for scane
        zer  scngo            reset goto switch for scane
+       zer  scncc            reset control card switch for scane
 .if    .cpol
        mov  polcs,=num01     reset poll count
        mov  polct,=num01     reset poll count
