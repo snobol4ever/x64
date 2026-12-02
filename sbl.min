@@ -29417,6 +29417,8 @@ errb4  bnz  kverl,err07      jump if errlimit non-zero
 *      return from prog. defined function is outstanding
 
 errc4  mov  xs,flptr         restore stack from flptr
+       beq  stage,=stgee,errb4 keep stage if error while evaluating
+       mov  stage,=stgxt     re-set stage for execute
        brn  errb4            merge
        ejc
 
